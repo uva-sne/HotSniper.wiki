@@ -8,3 +8,10 @@ The timestamps in `0.hb.log` match the simulation output, ie. the timestamp in t
 
 This makes sense because `heartbeat_init()` is called with a `buffer_depth` of 1 in all benchmarks.
 
+### Misc
+
+Script that help with automatic installation of hotsniper:
+
+`/home/spolstra/projects/hotsniper-sanity-check/automatic-install-part1.sh`
+`/home/spolstra/projects/hotsniper-sanity-check/automatic-install-part2.sh`
+
