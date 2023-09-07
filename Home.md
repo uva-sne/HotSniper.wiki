@@ -16,3 +16,8 @@ Script that help with automatic installation of hotsniper:
 `/home/spolstra/ownCloud/notes/hotsniper/automatic-install-part2.sh`
 
 The current fix for the `wget` certificate error on `rhino` is unfortunately still to disable certifcate checking with: `patch -p1 < ~/Makefile.parsec.patch`
+
+### Adding heatmap to results (overlap error)
+Tried to add a steady state heatmap to the simulation results. The directory is `~/projects/heatmaps/hotsniper-experiments`. When I run `source command.txt` in this directory a heat map is created but I also get the error HotSpot warning:
+`warning: overlap of functional blocks?`
+Is there a problem with my floorplan? I don't get this warning when I use the HotSpot in hotsniper (which is a bit older than ``~/projects/HotSpot`. 
