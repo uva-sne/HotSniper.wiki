@@ -12,6 +12,6 @@ This makes sense because `heartbeat_init()` is called with a `buffer_depth` of 1
 
 Script that help with automatic installation of hotsniper:
 
-`/home/spolstra/projects/hotsniper-sanity-check/automatic-install-part1.sh`
-`/home/spolstra/projects/hotsniper-sanity-check/automatic-install-part2.sh`
+`/home/spolstra/ownCloud/notes/hotsniper/automatic-install-part1.sh`
+`/home/spolstra/ownCloud/notes/hotsniper/automatic-install-part2.sh`
 
