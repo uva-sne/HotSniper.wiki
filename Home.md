@@ -15,3 +15,4 @@ Script that help with automatic installation of hotsniper:
 `/home/spolstra/ownCloud/notes/hotsniper/automatic-install-part1.sh`
 `/home/spolstra/ownCloud/notes/hotsniper/automatic-install-part2.sh`
 
+The current fix for the `wget` certificate error on `rhino` is unfortunately still to disable certifcate checking with: `patch -p1 < ~/Makefile.parsec.patch`
