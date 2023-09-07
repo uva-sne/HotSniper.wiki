@@ -21,4 +21,4 @@ The current fix for the `wget` certificate error on `rhino` is unfortunately sti
 Tried to add a steady state heatmap to the simulation results. The directory is `~/projects/heatmaps/hotsniper-experiments`. When I run `source command.txt` in this directory a heat map is created but I also get the error HotSpot warning:
 `warning: overlap of functional blocks?`
 Is there a problem with my floorplan? I don't get this warning when I use the HotSpot in hotsniper (which is a bit older than ``~/projects/HotSpot`. 
-Created an issue for this: #5
+Created an issue for this: https://github.com/uva-sne/HotSniper/issues/5
